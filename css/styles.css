@@ -1,22 +1,51 @@
 body {
     font-family: "Roboto", "Raleway", sans-serif;
     color: #2e2f42;
+    background-color: #fff;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+    margin: 0;
 }
 
 a {
-    font-style: normal;
     text-decoration: none;
 }
 
+address {
+    font-style: normal;
+}
+
 ul {
-    list-style: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: 1410px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
 }
 
 /* -------HEADER------ */
 
-.header {}
+.header {
+}
 
-.header-menu {}
+.header-menu {
+    display: flex;
+    align-items: center;
+}
 
 .header-logo {
     font-weight: 700;
@@ -26,13 +55,17 @@ ul {
     text-transform: uppercase;
     color: #4d5ae5;
     font-family: "Raleway", sans-serif;
+    margin-right: 76px;
 }
 
 .header-studio {
     color: #2e2f42;
 }
 
-.header-list {}
+.header-list {
+    display: flex;
+    gap: 40px;
+}
 
 .header-item {
     font-weight: 500;
@@ -51,9 +84,21 @@ color: #2e2f42;
     color: #404bbf;
 }
 
-.header-contacts {}
+.header-contacts {
+    margin-left: auto;
+}
 
-.contacts-list {}
+.header .container {
+    display: flex;
+    align-items: center;
+    height: 72px;
+}
+
+.contacts-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
 
 .contacts-item {}
 
@@ -63,6 +108,7 @@ color: #2e2f42;
     letter-spacing: 0.02em;
     color: #434455;
 }
+
 
 /* ----- HERO ----- */
 .hero {
